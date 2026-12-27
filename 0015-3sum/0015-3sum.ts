@@ -1,7 +1,6 @@
 function threeSum(nums: number[]): number[][] {
     const result: number[][] = []
     nums.sort((a, b) => a - b) // O(nlogn)
-    let seenSet = new Set<string>()
 
     for (let i = 0; i < nums.length; i++) { // O(n^2)
         if (nums[i] > 0) break
@@ -10,9 +9,7 @@ function threeSum(nums: number[]): number[][] {
         let r = nums.length - 1
         while (l < r) {
             let sum = nums[i] + nums[l] + nums[r]
-            let hash = `${nums[i]},${nums[l]},${nums[r]}`
-            if (sum === 0 && !seenSet.has(hash)) {
-                seenSet.add(hash)
+            if (sum === 0) {
                 result.push([nums[i], nums[l], nums[r]])
                 l++
                 r--
@@ -30,7 +27,9 @@ function threeSum(nums: number[]): number[][] {
     return result
 };
 
-
+// Lessons learned
+// 1. My solution was correct and you don't always need to think of a whole new approach for optimizations
+// 2. Simple skipping of characters and removing string concatenation can also improve performance.
 
 
 

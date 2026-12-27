@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Lakshayyy-m/neetcode-submissions-xny1tblp/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/Lakshayyy-m/neetcode-submissions-xny1tblp/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/Lakshayyy-m/neetcode-submissions-xny1tblp/tree/master/0088-merge-sorted-array) |
 | [0902-minimum-number-of-refueling-stops](https://github.com/Lakshayyy-m/neetcode-submissions-xny1tblp/tree/master/0902-minimum-number-of-refueling-stops) |
@@ -23,6 +24,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Lakshayyy-m/neetcode-submissions-xny1tblp/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/Lakshayyy-m/neetcode-submissions-xny1tblp/tree/master/0088-merge-sorted-array) |
 | [0917-boats-to-save-people](https://github.com/Lakshayyy-m/neetcode-submissions-xny1tblp/tree/master/0917-boats-to-save-people) |
 | [1709-alert-using-same-key-card-three-or-more-times-in-a-one-hour-period](https://github.com/Lakshayyy-m/neetcode-submissions-xny1tblp/tree/master/1709-alert-using-same-key-card-three-or-more-times-in-a-one-hour-period) |
@@ -37,6 +39,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Lakshayyy-m/neetcode-submissions-xny1tblp/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/Lakshayyy-m/neetcode-submissions-xny1tblp/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/Lakshayyy-m/neetcode-submissions-xny1tblp/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Lakshayyy-m/neetcode-submissions-xny1tblp/tree/master/0125-valid-palindrome) |
