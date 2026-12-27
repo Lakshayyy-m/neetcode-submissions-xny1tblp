@@ -16,6 +16,7 @@
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/Lakshayyy-m/neetcode-submissions-xny1tblp/tree/master/0125-valid-palindrome) |
 | [1709-alert-using-same-key-card-three-or-more-times-in-a-one-hour-period](https://github.com/Lakshayyy-m/neetcode-submissions-xny1tblp/tree/master/1709-alert-using-same-key-card-three-or-more-times-in-a-one-hour-period) |
 ## Sorting
 |  |
@@ -33,6 +34,7 @@
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/Lakshayyy-m/neetcode-submissions-xny1tblp/tree/master/0031-next-permutation) |
+| [0125-valid-palindrome](https://github.com/Lakshayyy-m/neetcode-submissions-xny1tblp/tree/master/0125-valid-palindrome) |
 ## Dynamic Programming
 |  |
 | ------- |
